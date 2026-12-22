@@ -108,3 +108,11 @@ ENV/
 
 # IDE settings
 .vscode/
+
+# Large OCR / Tesseract artifacts (excluded from GitHub: files >100 MB and build envs)
+tesseract_pkg.zip
+tesseract_pkg.conda
+tesseract/
+tesseract_extract/
+tessenv/
+ocr_work/
